@@ -1,10 +1,10 @@
 {
   "version": "alpha-0.1.2",
-  "build": 25,
+  "build": 26,
   "importance": "important",
   "desktopUrl": "https://github.com/Qwaiteer/qwaiteer-teacher-app/releases/download/alpha-0.1.2/qwaiteer.exe",
   "releaseNotes": [
-    "هذه الإصلاحات مؤقتة، والعمل جارٍ على إعادة تصميم التطبيق بالكامل."
+    "اصلاح تحضير مدرستي"
   ],
   "android": {
     "version": "alpha-0.1.2",
@@ -17,11 +17,11 @@
   },
   "windows": {
     "version": "alpha-0.1.2",
-    "build": 25,
+    "build": 26,
     "url": "https://github.com/Qwaiteer/qwaiteer-teacher-app/releases/download/alpha-0.1.2/qwaiteer.exe",
     "importance": "important",
     "releaseNotes": [
-      "هذه الإصلاحات مؤقتة، والعمل جارٍ على إعادة تصميم التطبيق بالكامل."
+      "اصلاح تحضير مدرستي"
     ]
   }
 }
