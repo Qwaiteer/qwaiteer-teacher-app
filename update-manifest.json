@@ -8,11 +8,11 @@
   ],
   "android": {
     "version": "alpha-0.1.2",
-    "build": 23,
+    "build": 26,
     "url": "https://github.com/Qwaiteer/qwaiteer-teacher-app/releases/download/alpha-0.1.2/qwaiteer.apk",
-    "importance": "important",
+    "importance": "optional",
     "releaseNotes": [
-      "إصلاح بعض الأخطاء وتحسين استقرار التطبيق."
+      "Registers and lesson preparation are now available together. Follow-up records and attendance drafts stay on this device. Submit attendance and lesson plans directly to Madrasati."
     ]
   },
   "windows": {
