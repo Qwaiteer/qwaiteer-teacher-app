@@ -1,10 +1,10 @@
 {
   "version": "alpha-0.1.2",
-  "build": 28,
-  "importance": "important",
+  "build": 29,
+  "importance": "optional",
   "desktopUrl": "https://github.com/Qwaiteer/qwaiteer-teacher-app/releases/download/alpha-0.1.2/qwaiteer.exe",
   "releaseNotes": [
-    "اصلاح تحضير مدرستي"
+    "Registers and lesson preparation are now available together. Follow-up records and attendance drafts stay on this device. Submit attendance and lesson plans directly to Madrasati."
   ],
   "android": {
     "version": "alpha-0.1.2",
@@ -17,11 +17,11 @@
   },
   "windows": {
     "version": "alpha-0.1.2",
-    "build": 28,
+    "build": 29,
     "url": "https://github.com/Qwaiteer/qwaiteer-teacher-app/releases/download/alpha-0.1.2/qwaiteer.exe",
-    "importance": "important",
+    "importance": "optional",
     "releaseNotes": [
-      "اصلاح تحضير مدرستي"
+      "Registers and lesson preparation are now available together. Follow-up records and attendance drafts stay on this device. Submit attendance and lesson plans directly to Madrasati."
     ]
   }
 }
