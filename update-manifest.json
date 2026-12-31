@@ -8,11 +8,11 @@
   ],
   "android": {
     "version": "alpha-0.1.2",
-    "build": 27,
+    "build": 28,
     "url": "https://github.com/Qwaiteer/qwaiteer-teacher-app/releases/download/alpha-0.1.2/qwaiteer.apk",
     "importance": "optional",
     "releaseNotes": [
-      "فعّل التحضير التلقائي، نحضّر حصصك للأسبوع القادم بعد آخر حصة بساعة. وننبّهك لرصد الحضور قبل نهاية الحصة بخمس دقائق."
+      "Voice attendance and fixes for reminders, Madrasati sign-in and timetables. • رصد الحضور بالصوت وإصلاحات للتنبيهات وتسجيل الدخول إلى مدرستي وعرض الجدول."
     ]
   },
   "windows": {
