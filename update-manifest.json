@@ -23,5 +23,14 @@
     "releaseNotes": [
       "Fix loading student names in the attendance register."
     ]
+  },
+  "ios": {
+    "version": "0.1.2",
+    "build": 7,
+    "url": "https://testflight.apple.com/join/xrbUEKxY",
+    "importance": "optional",
+    "releaseNotes": [
+      "ارصد الحضور بصوتك، واعرض الغائبين فقط. أضفنا الرصد التلقائي والمتأخر، وتقارير الحضور والمتابعة بصيغة PDF، ونسخًا احتياطية مشفّرة للسجل. حسّنّا الخطة الأسبوعية وقائمة الطلاب."
+    ]
   }
 }
